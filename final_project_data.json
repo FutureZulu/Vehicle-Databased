@@ -1,0 +1,384 @@
+{
+  "database": "final_project",
+  "provinces": [
+    {
+      "provinceId": 1,
+      "provinceName": "Alberta",
+      "regionCode": "AB"
+    },
+    {
+      "provinceId": 2,
+      "provinceName": "British Columbia",
+      "regionCode": "BC"
+    },
+    {
+      "provinceId": 3,
+      "provinceName": "Manitoba",
+      "regionCode": "MB"
+    },
+    {
+      "provinceId": 4,
+      "provinceName": "New Brunswick",
+      "regionCode": "NB"
+    },
+    {
+      "provinceId": 5,
+      "provinceName": "Newfoundland and Labrador",
+      "regionCode": "NL"
+    },
+    {
+      "provinceId": 6,
+      "provinceName": "Northwest Territories",
+      "regionCode": "NT"
+    },
+    {
+      "provinceId": 7,
+      "provinceName": "Nova Scotia",
+      "regionCode": "NS"
+    },
+    {
+      "provinceId": 8,
+      "provinceName": "Nunavut",
+      "regionCode": "NU"
+    },
+    {
+      "provinceId": 9,
+      "provinceName": "Ontario",
+      "regionCode": "ON"
+    },
+    {
+      "provinceId": 10,
+      "provinceName": "Prince Edward Island",
+      "regionCode": "PE"
+    },
+    {
+      "provinceId": 11,
+      "provinceName": "Quebec",
+      "regionCode": "QC"
+    },
+    {
+      "provinceId": 12,
+      "provinceName": "Saskatchewan",
+      "regionCode": "SK"
+    },
+    {
+      "provinceId": 13,
+      "provinceName": "Yukon",
+      "regionCode": "YT"
+    }
+  ],
+  "owners": [
+    {
+      "ownerId": 1,
+      "fullName": "James Wilson",
+      "address": "125 King Street West, Kingston, ON, K7L 2X1",
+      "phoneNumber": "+1-613-555-0101",
+      "driverLicense": "DL10001"
+    },
+    {
+      "ownerId": 2,
+      "fullName": "Sarah Thompson",
+      "address": "42 Jasper Avenue, Edmonton, AB, T5J 1N9",
+      "phoneNumber": "+1-780-555-0102",
+      "driverLicense": "DL10002"
+    },
+    {
+      "ownerId": 3,
+      "fullName": "Michael Chen",
+      "address": "88 Robson Street, Vancouver, BC, V6B 2A8",
+      "phoneNumber": "+1-604-555-0103",
+      "driverLicense": "DL10003"
+    },
+    {
+      "ownerId": 4,
+      "fullName": "Emily Martin",
+      "address": "17 Portage Avenue, Winnipeg, MB, R3B 2E9",
+      "phoneNumber": "+1-204-555-0104",
+      "driverLicense": "DL10004"
+    },
+    {
+      "ownerId": 5,
+      "fullName": "David Tremblay",
+      "address": "230 Rue Sainte-Catherine, Montreal, QC, H2X 1L4",
+      "phoneNumber": "+1-514-555-0105",
+      "driverLicense": "DL10005"
+    },
+    {
+      "ownerId": 6,
+      "fullName": "Jessica Brown",
+      "address": "56 Water Street, Halifax, NS, B3J 1A5",
+      "phoneNumber": "+1-902-555-0106",
+      "driverLicense": "DL10006"
+    },
+    {
+      "ownerId": 7,
+      "fullName": "Robert Anderson",
+      "address": "91 Queen Street, Fredericton, NB, E3B 1A1",
+      "phoneNumber": "+1-506-555-0107",
+      "driverLicense": "DL10007"
+    },
+    {
+      "ownerId": 8,
+      "fullName": "Amanda Patel",
+      "address": "310 Bay Street, Toronto, ON, M5H 2S6",
+      "phoneNumber": "+1-416-555-0108",
+      "driverLicense": "DL10008"
+    },
+    {
+      "ownerId": 9,
+      "fullName": "Christopher Roy",
+      "address": "72 Albert Street, Regina, SK, S4R 2N3",
+      "phoneNumber": "+1-306-555-0109",
+      "driverLicense": "DL10009"
+    },
+    {
+      "ownerId": 10,
+      "fullName": "Olivia MacDonald",
+      "address": "14 Water Street, St. Johns, NL, A1C 1A5",
+      "phoneNumber": "+1-709-555-0110",
+      "driverLicense": "DL10010"
+    }
+  ],
+  "vehicles": [
+    {
+      "vin": "1HGCM82633A004352",
+      "make": "Honda",
+      "model": "Accord",
+      "year": 2020,
+      "color": "Black",
+      "provinceId": 9,
+      "status": "Active"
+    },
+    {
+      "vin": "2T1BURHE5JC045821",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2019,
+      "color": "White",
+      "provinceId": 1,
+      "status": "Stolen"
+    },
+    {
+      "vin": "3FA6P0H73JR156294",
+      "make": "Ford",
+      "model": "Fusion",
+      "year": 2018,
+      "color": "Blue",
+      "provinceId": 2,
+      "status": "Active"
+    },
+    {
+      "vin": "5YJ3E1EA7KF317582",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2021,
+      "color": "Red",
+      "provinceId": 11,
+      "status": "Stolen"
+    },
+    {
+      "vin": "1C4RJFBG5LC284631",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year": 2022,
+      "color": "Silver",
+      "provinceId": 4,
+      "status": "Active"
+    },
+    {
+      "vin": "JM1BPACL2M1324567",
+      "make": "Mazda",
+      "model": "Mazda3",
+      "year": 2021,
+      "color": "Gray",
+      "provinceId": 7,
+      "status": "Stolen"
+    },
+    {
+      "vin": "KMHD84LF5JU672193",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2019,
+      "color": "White",
+      "provinceId": 3,
+      "status": "Active"
+    },
+    {
+      "vin": "1N4BL4BV5LC123789",
+      "make": "Nissan",
+      "model": "Altima",
+      "year": 2020,
+      "color": "Black",
+      "provinceId": 5,
+      "status": "Stolen"
+    },
+    {
+      "vin": "2HGFC2F69KH543210",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2021,
+      "color": "Blue",
+      "provinceId": 9,
+      "status": "Active"
+    },
+    {
+      "vin": "1FTFW1E50MFA98765",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2022,
+      "color": "Gray",
+      "provinceId": 12,
+      "status": "Stolen"
+    },
+    {
+      "vin": "WBA8E9G59GNU12345",
+      "make": "BMW",
+      "model": "328i",
+      "year": 2018,
+      "color": "White",
+      "provinceId": 13,
+      "status": "Active"
+    },
+    {
+      "vin": "WAUENAF49JA654321",
+      "make": "Audi",
+      "model": "A4",
+      "year": 2020,
+      "color": "Black",
+      "provinceId": 10,
+      "status": "Stolen"
+    },
+    {
+      "vin": "1G1ZD5ST9JF123456",
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "year": 2019,
+      "color": "Silver",
+      "provinceId": 6,
+      "status": "Active"
+    },
+    {
+      "vin": "00TESTVIN00000001",
+      "make": "Test",
+      "model": "Vehicle",
+      "year": 2024,
+      "color": "Green",
+      "provinceId": 8,
+      "status": "Stolen"
+    }
+  ],
+  "theftReports": [
+    {
+      "reportId": 1,
+      "vin": "1HGCM82633A004352",
+      "dateReported": "2025-02-14",
+      "reportingAgency": "Kingston Police Service",
+      "status": "Recovered",
+      "recoveryDate": "2025-02-19"
+    },
+    {
+      "reportId": 2,
+      "vin": "2T1BURHE5JC045821",
+      "dateReported": "2025-03-08",
+      "reportingAgency": "Edmonton Police Service",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 3,
+      "vin": "3FA6P0H73JR156294",
+      "dateReported": "2025-04-21",
+      "reportingAgency": "Vancouver Police Department",
+      "status": "Recovered",
+      "recoveryDate": "2025-04-25"
+    },
+    {
+      "reportId": 4,
+      "vin": "5YJ3E1EA7KF317582",
+      "dateReported": "2025-05-12",
+      "reportingAgency": "Service de police de la Ville de Montreal",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 5,
+      "vin": "1C4RJFBG5LC284631",
+      "dateReported": "2025-06-03",
+      "reportingAgency": "Fredericton Police Force",
+      "status": "Recovered",
+      "recoveryDate": "2025-06-10"
+    },
+    {
+      "reportId": 6,
+      "vin": "JM1BPACL2M1324567",
+      "dateReported": "2025-07-17",
+      "reportingAgency": "Halifax Regional Police",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 7,
+      "vin": "KMHD84LF5JU672193",
+      "dateReported": "2025-08-09",
+      "reportingAgency": "Winnipeg Police Service",
+      "status": "Recovered",
+      "recoveryDate": "2025-08-15"
+    },
+    {
+      "reportId": 8,
+      "vin": "1N4BL4BV5LC123789",
+      "dateReported": "2025-09-22",
+      "reportingAgency": "Royal Newfoundland Constabulary",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 9,
+      "vin": "2HGFC2F69KH543210",
+      "dateReported": "2025-10-11",
+      "reportingAgency": "Toronto Police Service",
+      "status": "Recovered",
+      "recoveryDate": "2025-10-14"
+    },
+    {
+      "reportId": 10,
+      "vin": "1FTFW1E50MFA98765",
+      "dateReported": "2025-11-05",
+      "reportingAgency": "Regina Police Service",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 11,
+      "vin": "WBA8E9G59GNU12345",
+      "dateReported": "2026-01-19",
+      "reportingAgency": "Whitehorse RCMP",
+      "status": "Recovered",
+      "recoveryDate": "2026-01-23"
+    },
+    {
+      "reportId": 12,
+      "vin": "WAUENAF49JA654321",
+      "dateReported": "2026-03-14",
+      "reportingAgency": "Charlottetown Police Services",
+      "status": "Open",
+      "recoveryDate": null
+    },
+    {
+      "reportId": 13,
+      "vin": "1G1ZD5ST9JF123456",
+      "dateReported": "2026-05-28",
+      "reportingAgency": "Yellowknife RCMP",
+      "status": "Recovered",
+      "recoveryDate": "2026-06-02"
+    },
+    {
+      "reportId": 14,
+      "vin": "00TESTVIN00000001",
+      "dateReported": "2026-07-09",
+      "reportingAgency": "RCMP",
+      "status": "Open",
+      "recoveryDate": null
+    }
+  ]
+}
