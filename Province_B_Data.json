@@ -1,0 +1,52 @@
+[
+  {
+    "VIN": "1HGCM82633A004352",
+    "Make": "Honda",
+    "Model": "Accord",
+    "Year": 2020,
+    "Colour": "Black",
+    "ProvinceID": 9,
+    "OwnerID": 1,
+    "Status": "Active"
+  },
+  {
+    "VIN": "2HGFC2F69KH543210",
+    "Make": "Honda",
+    "Model": "Civic",
+    "Year": 2021,
+    "Colour": "Blue",
+    "ProvinceID": 9,
+    "OwnerID": 8,
+    "Status": "Active"
+  },
+  {
+    "VIN": "2HGFC2F59MH123456",
+    "Make": "Honda",
+    "Model": "Civic",
+    "Year": 2022,
+    "Colour": "Red",
+    "ProvinceID": 9,
+    "OwnerID": 1,
+    "Status": "Active"
+  },
+  {
+    "VIN": "1G1ZD5ST2LF123456",
+    "Make": "Chevrolet",
+    "Model": "Malibu",
+    "Year": 2021,
+    "Colour": "Black",
+    "ProvinceID": 9,
+    "OwnerID": 8,
+    "Status": "Stolen"
+  },
+  {
+    "VIN": "3N1AB7AP5KY123456",
+    "Make": "Nissan",
+    "Model": "Sentra",
+    "Year": 2020,
+    "Colour": "White",
+    "ProvinceID": 9,
+    "OwnerID": 1,
+    "Status": "Active"
+  }
+]
